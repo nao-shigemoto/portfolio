@@ -1,0 +1,521 @@
+@charset "UTF-8";
+
+/* カラー変数・フォント定義 */
+:root {
+  --bg-cream: #FCF9F4;
+  --bg-white: #FFFFFF;
+  --accent-pink: #F28B8B;
+  --accent-pink-light: #F9D6D6;
+  --text-main: #4A423E;
+  --text-sub: #7D726D;
+  --border-color: #EADCD8;
+
+  --font-en: 'Cormorant Garamond', serif;
+  --font-ja: 'Zen Kaku Gothic New', sans-serif;
+}
+
+/* リセット・ベーススタイル */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  background-color: var(--bg-cream);
+  color: var(--text-main);
+  font-family: var(--font-ja);
+  line-height: 1.8;
+  letter-spacing: 0.05em;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  transition: opacity 0.3s ease;
+}
+
+a:hover {
+  opacity: 0.7;
+}
+
+.container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.section {
+  padding: 90px 0;
+}
+
+/* セクションタイトル */
+.section-title {
+  font-family: var(--font-en);
+  font-size: 2.8rem;
+  font-weight: 600;
+  color: var(--accent-pink);
+  text-align: center;
+  margin-bottom: 48px;
+  letter-spacing: 0.04em;
+}
+
+/* ヘッダー */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(252, 249, 244, 0.92);
+  backdrop-filter: blur(6px);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-family: var(--font-en);
+  font-size: 1.25rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+.global-nav ul {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+}
+
+.global-nav a {
+  font-family: var(--font-en);
+  font-size: 1.1rem;
+  color: var(--text-main);
+}
+
+/* 1. Heroセクション */
+.hero {
+  padding: 140px 0 120px;
+  text-align: center;
+  background-color: var(--bg-cream);
+}
+
+.hero-title {
+  font-family: var(--font-en);
+  font-size: clamp(3.5rem, 8vw, 5.5rem);
+  font-weight: 500;
+  color: var(--accent-pink);
+  line-height: 1.1;
+  margin-bottom: 16px;
+}
+
+.hero-subtitle {
+  font-size: 0.95rem;
+  letter-spacing: 0.2em;
+  color: var(--text-sub);
+}
+
+/* 2. About me */
+.about-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  background-color: var(--bg-white);
+  padding: 48px;
+  border-radius: 24px;
+  box-shadow: 0 8px 24px rgba(74, 66, 62, 0.04);
+}
+
+.about-image {
+  flex-shrink: 0;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: var(--bg-cream);
+  border: 2px solid var(--accent-pink-light);
+}
+
+.about-text p + p {
+  margin-top: 16px;
+}
+
+/* 3. Skills */
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.service-card {
+  display: flex;
+  flex-direction: column; /* 縦並びに変更 */
+  align-items: center;    /* 中央揃え */
+  text-align: center;     /* テキスト中央揃え */
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  padding: 36px 24px;
+  box-shadow: 0 6px 20px rgba(74, 66, 62, 0.05);
+}
+
+.service-icon {
+  width: 48px;            /* アイコンのサイズ（お好みで 40px〜56px で調整） */
+  margin-bottom: 16px;    /* アイコンと日本語タイトルの間の余白 */
+}
+
+.service-icon img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.service-ja {
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+}
+
+.service-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+.concept-box { /* ← index.html の枠のクラス名に合わせてください */
+  background-color: var(--bg-white);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  padding: 48px 40px;
+  box-shadow: 0 6px 20px rgba(74, 66, 62, 0.05);
+  text-align: center;
+}
+.concept-catch {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent-pink);
+  margin-bottom: 24px;
+  letter-spacing: 0.08em;
+}
+
+.concept-desc {
+  color: var(--text-main);
+  line-height: 2;
+}
+
+/* 5. Flow（スライドのタイムライン＋ピル型デザインを再現） */
+.flow-list {
+  list-style: none;
+  max-width: 680px;
+  margin: 0 auto;
+  position: relative;
+  padding-left: 44px;
+}
+
+/* 左側の縦線 */
+.flow-list::before {
+  content: "";
+  position: absolute;
+  left: 13px;
+  top: 24px;
+  bottom: 24px;
+  width: 1px;
+  background-color: var(--accent-pink-light);
+}
+
+.flow-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.flow-item:last-child {
+  margin-bottom: 0;
+}
+
+/* 花・クローバー風のピンクマーカー */
+.flow-marker {
+  position: absolute;
+  left: -40px;
+  width: 20px;
+  height: 20px;
+  background-color: var(--accent-pink);
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  z-index: 2; /* 雫を横線より前に出す */
+}
+
+/* 雫の右端付近から横線を出す */
+.flow-marker::after {
+  content: "";
+  position: absolute;
+  top: 90%;
+  left: 100%;        /* 雫の右端からスタート */
+  width: 14px;       /* カプセルまでの長さ（必要に応じて 12px〜20px で調整） */
+  height: 1px;
+  background-color: var(--accent-pink-light);
+  transform-origin: 0 50%;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.flow-pill {
+  width: 100%;
+  background-color: var(--bg-white);
+  border: 1.5px solid var(--accent-pink-light);
+  border-radius: 999px;
+  padding: 16px 32px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 4px 12px rgba(242, 139, 139, 0.08);
+}
+
+.flow-step {
+  font-family: var(--font-en);
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--accent-pink);
+}
+
+.flow-divider {
+  color: var(--accent-pink-light);
+}
+
+.flow-name {
+  font-size: 1.05rem;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+/* 6. Works */
+.works-category + .works-category {
+  margin-top: 72px;
+}
+
+.works-cat-title {
+  font-family: var(--font-en);
+  font-size: 1.5rem;
+  color: var(--accent-pink);
+  margin-bottom: 24px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.works-cat-title span {
+  font-family: var(--font-ja);
+  font-size: 0.9rem;
+  color: var(--text-sub);
+  font-weight: 400;
+}
+
+.work-featured {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 36px;
+  align-items: center;
+  background-color: var(--bg-white);
+  padding: 32px;
+  border-radius: 20px;
+  border: 1px solid var(--border-color);
+}
+
+.work-mockup {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+}
+
+.work-info h4 {
+  font-size: 1.25rem;
+  margin-bottom: 12px;
+  color: var(--text-main);
+}
+
+.work-info p {
+  font-size: 0.95rem;
+  color: var(--text-sub);
+}
+
+/* バナーグリッド */
+.banner-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.banner-item {
+  background-color: var(--bg-white);
+  padding: 14px;
+  border-radius: 16px;
+  border: 1px solid var(--border-color);
+}
+
+.banner-item img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.banner-caption {
+  font-size: 0.85rem;
+  color: var(--text-sub);
+  text-align: center;
+}
+
+/* Contact */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.contact-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 1 / 1; /* 正方形に近いしっかりしたカード比率 */
+  border-radius: 28px;
+  text-decoration: none;
+  color: var(--text-main, #4a423e);
+  padding: 32px 20px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(74, 66, 62, 0.08);
+}
+
+/* 見本に合わせた色合い（お好みで調整してください） */
+.contact-card.is-pink {
+  background-color: #dec0c3;
+}
+
+.contact-card.is-beige {
+  background-color: #dfd6cf;
+}
+
+.contact-icon {
+  width: 72px;
+  height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 18px;
+  color: var(--text-main, #4a423e);
+}
+
+.contact-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.contact-label {
+  font-size: 1.05rem;
+  letter-spacing: 0.04em;
+}
+
+/* スマホ表示時は1列または2列にする場合 */
+@media (max-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    max-width: 340px;
+  }
+}
+
+/* フッター */
+.site-footer {
+  text-align: center;
+  padding: 32px 24px;
+  font-size: 0.8rem;
+  color: var(--text-sub);
+  border-top: 1px solid var(--border-color);
+}
+
+/* レスポンシブ対応（タブレット・スマホ） */
+@media (max-width: 768px) {
+  .header-inner {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .global-nav ul {
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+    padding: 32px 24px;
+    gap: 24px;
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .pc-only {
+    display: none;
+  }
+
+  .flow-list {
+    padding-left: 32px;
+  }
+
+  .flow-pill {
+    padding: 14px 20px;
+    gap: 12px;
+  }
+
+  .work-featured {
+    grid-template-columns: 1fr;
+  }
+
+  .banner-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+
+  .contact-card {
+    padding: 24px;
+  }
+
+  .contact-row {
+    flex-direction: column;
+    gap: 4px;
+  }
+}
+/* Worksの動画用 */
+.works-video {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px; /* 画像に角丸がついている場合は同じ数値に合わせる */
+  box-shadow: 0 4px 16px rgba(74, 66, 62, 0.08);
+}
