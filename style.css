@@ -464,11 +464,15 @@ a:hover {
   }
 
   .global-nav ul {
-    gap: 16px;
-    flex-wrap: wrap;
+    gap: 10px;
+    flex-wrap: nowrap;
     justify-content: center;
   }
 
+  .global-nav a {
+    font-size: 0.75rem;
+    letter-spacing: 0.02em;
+  }
   .about-content {
     flex-direction: column;
     text-align: center;
@@ -485,7 +489,7 @@ a:hover {
   }
 
   .flow-list {
-    padding-left: 32px;
+    padding-left: 44px;
   }
 
   .flow-pill {
@@ -506,10 +510,29 @@ a:hover {
     padding: 24px;
   }
 
-  .contact-row {
+.contact-row {
     flex-direction: column;
-    gap: 4px;
+    align-items: center;
+    gap: 16px;
   }
+
+  .contact-item,
+  .contact-box,
+  .contact-link {
+    width: 100%;
+    max-width: 260px; /* 横幅をコンパクトにする */
+    height: auto;
+    min-height: 140px; /* 高さを抑える（正方形指定を解除） */
+    aspect-ratio: auto;
+    padding: 24px 16px;
+  }
+
+  .service-grid,
+  .services-grid {
+    grid-template-columns: 1fr;
+    flex-direction: column;
+    gap: 20px;
+  }  
 }
 /* Worksの動画用 */
 .works-video {
