@@ -4,297 +4,434 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Portfolio. | WEB DESIGNER NAO SHIGEMOTO</title>
-  <!-- Google Fonts: 見出し用のセリフ体と本文用のゴシック体 -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Dancing+Script:wght@600;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body id="top">
+
+  <!-- 背景の柔らかな装飾 -->
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
 
   <!-- ヘッダーナビゲーション -->
   <header class="site-header">
     <div class="header-inner">
-      <a href="#" class="logo">NAO SHIGEMOTO</a>
-      <nav class="global-nav">
+      <a href="#top" class="logo">portfolio</a>
+
+      <button class="nav-toggle" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="global-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="global-nav" id="global-nav">
         <ul>
           <li><a href="#about">About</a></li>
-          <li><a href="#service">Service</a></li>
           <li><a href="#concept">Concept</a></li>
+          <li><a href="#service">Service</a></li>
           <li><a href="#flow">Flow</a></li>
           <li><a href="#works">Works</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#contact" class="nav-cta">Contact</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
   <main>
-    <!-- 1. メインビジュアル (Hero) -->
+    <!-- 1. メインビジュアル (エディトリアル・アーチレイアウト) -->
     <section class="hero">
       <div class="container">
-        <h1 class="hero-title">Portfolio.</h1>
-        <p class="hero-subtitle">WEB DESIGNER | NAO SHIGEMOTO</p>
+        <div class="hero-stage">
+          <!-- コーナー装飾ライン -->
+          <span class="hero-sparkle hero-sparkle--tl" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
+          </span>
+          <span class="hero-sparkle hero-sparkle--tr" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
+          </span>
+          <span class="hero-corner hero-corner--bl" aria-hidden="true"></span>
+          <span class="hero-corner hero-corner--br" aria-hidden="true"></span>
+
+          <div class="hero-editorial">
+            <div class="hero-word hero-word--left" aria-hidden="true">
+              <span class="hero-word-outline">PORT</span>
+              <span class="hero-word-solid">PORT</span>
+            </div>
+
+            <div class="hero-arch-wrap">
+              <span class="hero-arch-star hero-arch-star--tr" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
+              </span>
+              <span class="hero-arch-star hero-arch-star--bl" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0L14.5 9.5L24 12L14.5 14.5L12 24L9.5 14.5L0 12L9.5 9.5Z"/></svg>
+              </span>
+              <div class="hero-arch-outer">
+                <div class="hero-arch-inner hero-slideshow">
+                  <img src="images/hero-work-1.jpg" alt="Webサイト制作実績（SAMPLE SCHOOL）" class="hero-slide is-active">
+                  <img src="images/hero-work-2.jpg" alt="SNSバナー制作実績（脱毛サロン）" class="hero-slide">
+                  <img src="images/hero-work-3.jpg" alt="LP制作実績（ウェディングフォト）" class="hero-slide">
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-word hero-word--right" aria-hidden="true">
+              <span class="hero-word-outline">FOLIO</span>
+              <span class="hero-word-solid">FOLIO</span>
+            </div>
+          </div>
+
+          <h1 class="sr-only">PORTFOLIO — Nao Shigemoto</h1>
+        </div>
       </div>
     </section>
 
     <!-- 2. About me -->
     <section id="about" class="section about">
       <div class="container">
-        <h2 class="section-title">About me.</h2>
-        <div class="about-content">
-          <div class="about-image">
-            <!-- ※実際のイラスト画像パスに差し替えてください -->
-            <img src="images/Webデザイナー.PNG" alt="Nao Shigemoto イラスト">
+        <div class="section-head">
+          <span class="section-kicker">01 / PROFILE</span>
+          <h2 class="section-title">About me.</h2>
+        </div>
+
+        <div class="about-panel reveal">
+          <div class="about-profile">
+            <div class="about-avatar">
+              <img src="images/myicon.PNG" alt="Nao Shigemoto イラスト">
+            </div>
+            <div class="about-meta">
+              <p class="about-name-en">NAO</p>
+              <p class="about-role">Web Designer</p>
+            </div>
           </div>
-          <div class="about-text">
-            <p>
-              フリーランスウェブデザイナーとして活動中。<br>
-              SNS画像制作やホームページ制作など幅広く制作しています。
+
+          <div class="about-body">
+            <p class="about-lead">
+              香川県を拠点に活動しているフリーランスのWEBデザイナーです。<br>
+              ホームページやランディングページの制作をはじめ、SNS投稿画像・バナー制作、名刺やチラシなどの紙ものデザインまで幅広く手がけています。
             </p>
             <p>
-              丁寧なヒヤリングを通じて、あなたの想いをカタチにするデザインをご提案します。<br>
-              まずはお気軽にご相談ください。
+              お一人おひとりの世界観や強みを大切にしながら、見た目の心地よさだけでなく「伝わる・使いやすい」デザインを心がけています。初めてのご依頼でも安心してお任せいただけるよう、丁寧でスムーズなやり取りを大切にしていますので、まずはお気軽にご相談ください。
             </p>
+            <div class="about-tools">
+              <p class="about-tools-label">使用ツール</p>
+              <div class="about-tags">
+                <span>Figma</span>
+                <span>Canva</span>
+                <span>HTML / CSS</span>
+                <span>Studio</span>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 3. Skills -->
-    <section id="service" class="section service">
-      <div class="container">
-        <h2 class="section-title">Service.</h2>
-  <div class="service-grid">
-  <!-- 1. ウェブサイト -->
-  <div class="service-card">
-    <div class="service-icon">
-      <img src="images/iconpc.png" alt="WEB制作のアイコン">
-    </div>
-    <div class="service-content">
-      <h3 class="service-ja">WEB制作</h3>
-      <ul class="service-list">
-        <li>ホームページ制作</li>
-        <li>ランディングページ制作</li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- 2. バナー -->
-  <div class="service-card">
-    <div class="service-icon">
-      <img src="images/iconbanner.png" alt="デザイン制作のアイコン">
-    </div>
-    <div class="service-content">
-      <h3 class="service-ja">デザイン制作</h3>
-      <ul class="service-list">
-        <li>バナー・SNS投稿画像</li>
-        <li>ヘッダー画像</li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- 3. デザイン（97行目以降も同様に直してください） -->
-  <div class="service-card">
-    <div class="service-icon">
-      <img src="images/アイコン名刺.png" alt="紙もののデザインのアイコン">
-    </div>
-    <div class="service-content">
-      <h3 class="service-ja">紙もののデザイン</h3>
-      <ul class="service-list">
-        <li>名刺・チラシ・メニュー</li>
-        <li>など</li>
-      </ul>
-    </div>
-  </div>
-</div>
-    </section>
-
-    <!-- 4. Concept -->
+    <!-- 3. Concept (フルワイドのローズピンク・ステートメント) -->
     <section id="concept" class="section concept">
       <div class="container">
-        <h2 class="section-title">Concept.</h2>
-        <div class="concept-box">
-          <h3 class="concept-catch">想いをカタチにするデザイン</h3>
-          <p class="concept-desc">
-            丁寧なヒヤリングを通じて、あなたの想いをカタチにするデザインをご提案します。<br>
-            表面的な装飾だけでなく、目的やターゲットに寄り添った設計で、<br class="pc-only">
-            ブランドの価値と成果を最大化します。
-          </p>
+        <div class="concept-banner reveal">
+          <div class="concept-label-wrap">
+            <span class="section-kicker">02 / CONCEPT</span>
+            <h2 class="section-title">Concept.</h2>
+          </div>
+          <div class="concept-content">
+            <h3 class="concept-catch">想いをカタチにするデザイン</h3>
+            <p class="concept-desc">
+              丁寧なヒアリングを通じて、あなたの想いをカタチにするデザインをご提案します。<br class="pc-only">
+              表面的な装飾だけでなく、目的やターゲットに寄り添った設計で、<br class="pc-only">
+              ブランドの価値と成果を最大化します。
+            </p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 5. Flow -->
+    <!-- 4. Service (ナンバリング付き3カラムカード) -->
+    <section id="service" class="section service">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-kicker">03 / WHAT I DO</span>
+          <h2 class="section-title">Service.</h2>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <div class="service-card-top">
+              <span class="service-num">01</span>
+              <div class="service-icon">
+                <svg viewBox="0 0 64 64" fill="currentColor" aria-label="WEB制作のアイコン" role="img">
+                  <path d="M13 13a5 5 0 0 0-5 5v25a5 5 0 0 0 5 5h38a5 5 0 0 0 5-5V18a5 5 0 0 0-5-5H13zm1 6h36v23H14V19zM5 51a2.5 2.5 0 0 0 2.5 2.5h49A2.5 2.5 0 0 0 59 51v-1H5v1z"/>
+                </svg>
+              </div>
+            </div>
+            <h3 class="service-ja">WEB制作</h3>
+            <p class="service-en">Web Design</p>
+            <ul class="service-list">
+              <li>ホームページ制作</li>
+              <li>ランディングページ制作</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card-top">
+              <span class="service-num">02</span>
+              <div class="service-icon">
+                <img src="images/iconbanner.png" alt="デザイン制作のアイコン">
+              </div>
+            </div>
+            <h3 class="service-ja">デザイン制作</h3>
+            <p class="service-en">Banner &amp; SNS</p>
+            <ul class="service-list">
+              <li>バナー・SNS投稿画像</li>
+              <li>ヘッダー画像</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-card-top">
+              <span class="service-num">03</span>
+              <div class="service-icon">
+                <img src="images/iconmeisi.png" alt="紙もののデザインのアイコン">
+              </div>
+            </div>
+            <h3 class="service-ja">紙もののデザイン</h3>
+            <p class="service-en">Print Design</p>
+            <ul class="service-list">
+              <li>名刺・チラシ・メニュー</li>
+              <li>各種ショップツールなど</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Flow (横並び5ステップ・コネクテッドステッパー) -->
     <section id="flow" class="section flow">
       <div class="container">
-        <h2 class="section-title">Flow.</h2>
-        <ol class="flow-list">
-          <li class="flow-item">
-            <span class="flow-marker"></span>
-            <div class="flow-pill">
-              <span class="flow-step">Step 01</span>
-              <span class="flow-divider">|</span>
-              <span class="flow-name">ヒアリング</span>
-            </div>
+        <div class="section-head">
+          <span class="section-kicker">04 / PROCESS</span>
+          <h2 class="section-title">Flow.</h2>
+        </div>
+
+        <ol class="flow-stepper reveal">
+          <li class="flow-step-card">
+            <div class="flow-step-badge">01</div>
+            <p class="flow-step-en">Step 01</p>
+            <h3 class="flow-step-ja">ヒアリング</h3>
           </li>
-          <li class="flow-item">
-            <span class="flow-marker"></span>
-            <div class="flow-pill">
-              <span class="flow-step">Step 02</span>
-              <span class="flow-divider">|</span>
-              <span class="flow-name">お見積り</span>
-            </div>
+          <li class="flow-step-card">
+            <div class="flow-step-badge">02</div>
+            <p class="flow-step-en">Step 02</p>
+            <h3 class="flow-step-ja">お見積り</h3>
           </li>
-          <li class="flow-item">
-            <span class="flow-marker"></span>
-            <div class="flow-pill">
-              <span class="flow-step">Step 03</span>
-              <span class="flow-divider">|</span>
-              <span class="flow-name">デザイン</span>
-            </div>
+          <li class="flow-step-card">
+            <div class="flow-step-badge">03</div>
+            <p class="flow-step-en">Step 03</p>
+            <h3 class="flow-step-ja">デザイン</h3>
           </li>
-          <li class="flow-item">
-            <span class="flow-marker"></span>
-            <div class="flow-pill">
-              <span class="flow-step">Step 04</span>
-              <span class="flow-divider">|</span>
-              <span class="flow-name">修正</span>
-            </div>
+          <li class="flow-step-card">
+            <div class="flow-step-badge">04</div>
+            <p class="flow-step-en">Step 04</p>
+            <h3 class="flow-step-ja">修正</h3>
           </li>
-          <li class="flow-item">
-            <span class="flow-marker"></span>
-            <div class="flow-pill">
-              <span class="flow-step">Step 05</span>
-              <span class="flow-divider">|</span>
-              <span class="flow-name">納品</span>
-            </div>
+          <li class="flow-step-card">
+            <div class="flow-step-badge">05</div>
+            <p class="flow-step-en">Step 05</p>
+            <h3 class="flow-step-ja">納品</h3>
           </li>
         </ol>
       </div>
     </section>
 
-    <!-- 6. Works -->
+    <!-- 6. Works (交互レイアウト + ギャラリー + 拡大モーダル) -->
     <section id="works" class="section works">
       <div class="container">
-        <h2 class="section-title">Works.</h2>
+        <div class="section-head">
+          <span class="section-kicker">05 / PORTFOLIO</span>
+          <h2 class="section-title">Works.</h2>
+        </div>
 
-        <!-- WEB SITE -->
-        <div class="works-category">
-          <h3 class="works-cat-title">WEB SITE <span>| ウェブサイト</span></h3>
-          <div class="work-featured">
-            <div class="work-mockup">
-              <!-- ※実際の制作実績画像に差し替えてください -->
-             <video src="images/portfolio.mov" autoplay loop muted playsinline class="works-video"></video> 
+        <!-- WEB SITE & LP -->
+        <div class="works-featured-stack">
+          <article class="work-showcase reveal">
+            <div class="work-media work-video-wrap" data-video-player>
+              <video src="images/portfolio.mov#t=0.1" preload="metadata" loop muted playsinline class="work-video"></video>
+              <button type="button" class="work-play-overlay" aria-label="動画を再生する">
+                <span class="work-play-circle" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5-11-6.5z"/></svg>
+                </span>
+                <span class="work-play-label">クリックで再生</span>
+              </button>
             </div>
-            <div class="work-info">
-              <h4>SAMPLE SCHOOL</h4>
-              <p>
-                働く女性のためのWebデザインスクール「SAMPLE SCHOOL」のWebサイトデザイン。<br>
+            <div class="work-detail">
+              <span class="work-tag">WEB SITE | ウェブサイト</span>
+              <h3 class="work-name">SAMPLE SCHOOL</h3>
+              <p class="work-text">
+                働く女性のためのWebデザインスクール「SAMPLE SCHOOL」のWebサイトデザイン。
                 未経験からでも安心して学べる親しみやすさと、ターゲット層に合わせた柔らかなトーンで設計しました。
               </p>
+              <button type="button" class="work-zoom-btn" data-lightbox-src="images/IMG_6186.PNG" data-lightbox-title="SAMPLE SCHOOL — 全体デザイン">
+                全体デザインを見る
+              </button>
             </div>
-          </div>
-        </div>
+          </article>
 
-        <!-- LP -->
-        <div class="works-category">
-          <h3 class="works-cat-title">LP <span>| ランディングページ</span></h3>
-          <div class="work-featured">
-            <div class="work-mockup">
-              <!-- ※実際の制作実績画像に差し替えてください -->
+          <article class="work-showcase is-reversed reveal">
+            <div class="work-media is-clickable" data-lightbox-src="images/nail.PNG" data-lightbox-title="LEA NAIL（レアネイル）— ランディングページ">
               <img src="images/nail.PNG" alt="LEA NAIL ランディングページ">
             </div>
-            <div class="work-info">
-              <h4>LEA NAIL（レアネイル）</h4>
-              <p>
-                「日常に寄り添う、上品なネイル」をコンセプトにしたネイルサロンのランディングページ。<br>
+            <div class="work-detail">
+              <span class="work-tag">LP | ランディングページ</span>
+              <h3 class="work-name">LEA NAIL（レアネイル）</h3>
+              <p class="work-text">
+                「日常に寄り添う、上品なネイル」をコンセプトにしたネイルサロンのランディングページ。
                 完全個室の特別感やメニューの分かりやすさを重視し、予約導線までスムーズに誘導する構成にしています。
               </p>
+              <button type="button" class="work-zoom-btn" data-lightbox-src="images/nail.PNG" data-lightbox-title="LEA NAIL（レアネイル）— ランディングページ">
+                画像を拡大する
+              </button>
             </div>
-          </div>
+          </article>
         </div>
 
-        <!-- BANNER -->
-        <div class="works-category">
-          <h3 class="works-cat-title">BANNER <span>| SNS画像</span></h3>
+        <!-- BANNER | SNS画像 -->
+        <div class="works-banners">
+          <div class="works-subhead">
+            <h3>BANNER <span>| SNS画像</span></h3>
+            <p class="works-hint">クリックで拡大表示できます</p>
+          </div>
+
           <div class="banner-grid">
-            <div class="banner-item">
-              <img src="images/ファッション.PNG" alt="2026 Autumn Collection バナー">
-              <p class="banner-caption">アパレル キャンペーンバナー</p>
-            </div>
-            <div class="banner-item">
-              <img src="images/脱毛.PNG" alt="脱毛サロン バナー">
-              <p class="banner-caption">美容・脱毛サロン 広告バナー</p>
-            </div>
-            <div class="banner-item">
-              <img src="images/オンラインセミナー.png" alt="SNS集客術 セミナーバナー">
-              <p class="banner-caption">オンラインセミナー 告知画像</p>
-            </div>
-            <div class="banner-item">
-              <img src="images/【バナー】ヨガ講座.png" alt="ヨガインストラクター養成講座 バナー">
-              <p class="banner-caption">ヨガ講座 体験募集バナー</p>
-            </div>
-            <div class="banner-item">
-              <img src="images/【バナー】夏旅キャンペーン.png" alt="夏旅キャンペーン バナー">
-              <p class="banner-caption">旅行キャンペーン SNS画像</p>
-            </div>
-            <div class="banner-item">
-              <img src="images/デザインスクール.PNG" alt="フリーランス向け SNS画像">
-              <p class="banner-caption">Webデザイナー向け SNS投稿画像</p>
-            </div>
+            <figure class="banner-card reveal" data-lightbox-src="images/facion.PNG" data-lightbox-title="アパレル キャンペーンバナー">
+              <div class="banner-thumb">
+                <img src="images/facion.PNG" alt="2026 Autumn Collection バナー">
+                <span class="banner-overlay">拡大する</span>
+              </div>
+              <figcaption class="banner-caption">アパレル キャンペーンバナー</figcaption>
+            </figure>
+
+            <figure class="banner-card reveal" data-lightbox-src="images/datumou.PNG" data-lightbox-title="美容・脱毛サロン 広告バナー">
+              <div class="banner-thumb">
+                <img src="images/datumou.PNG" alt="脱毛サロン バナー">
+                <span class="banner-overlay">拡大する</span>
+              </div>
+              <figcaption class="banner-caption">美容・脱毛サロン 広告バナー</figcaption>
+            </figure>
+
+            <figure class="banner-card reveal" data-lightbox-src="images/seminer.png" data-lightbox-title="オンラインセミナー 告知画像">
+              <div class="banner-thumb">
+                <img src="images/seminer.png" alt="SNS集客術 セミナーバナー">
+                <span class="banner-overlay">拡大する</span>
+              </div>
+              <figcaption class="banner-caption">オンラインセミナー 告知画像</figcaption>
+            </figure>
+
+            <figure class="banner-card reveal" data-lightbox-src="images/yoga.png" data-lightbox-title="ヨガ講座 体験募集バナー">
+              <div class="banner-thumb">
+                <img src="images/yoga.png" alt="ヨガインストラクター養成講座 バナー">
+                <span class="banner-overlay">拡大する</span>
+              </div>
+              <figcaption class="banner-caption">ヨガ講座 体験募集バナー</figcaption>
+            </figure>
+
+            <figure class="banner-card reveal" data-lightbox-src="images/sumertravel.png" data-lightbox-title="旅行キャンペーン SNS画像">
+              <div class="banner-thumb">
+                <img src="images/sumertravel.png" alt="夏旅キャンペーン バナー">
+                <span class="banner-overlay">拡大する</span>
+              </div>
+              <figcaption class="banner-caption">旅行キャンペーン SNS画像</figcaption>
+            </figure>
+
+            <figure class="banner-card reveal" data-lightbox-src="images/designschool.PNG" data-lightbox-title="Webデザイナー向け SNS投稿画像">
+              <div class="banner-thumb">
+                <img src="images/designschool.PNG" alt="フリーランス向け SNS画像">
+                <span class="banner-overlay">拡大する</span>
+              </div>
+              <figcaption class="banner-caption">Webデザイナー向け SNS投稿画像</figcaption>
+            </figure>
           </div>
         </div>
-
       </div>
     </section>
 
-    <!-- 7. Contact -->
- <section id="contact" class="section contact">
-  <div class="container">
-    <h2 class="section-title">Contact.</h2>
+    <!-- 7. Contact (お問い合わせフォーム + SNSアイコン) -->
+    <section id="contact" class="section contact">
+      <div class="container">
+        <div class="contact-panel reveal">
+          <div class="contact-header">
+            <span class="section-kicker">06 / GET IN TOUCH</span>
+            <h2 class="section-title">Contact.</h2>
+            <p class="contact-lead">制作のご相談やご質問など、下記フォームよりお気軽にご相談ください。</p>
+          </div>
 
-    <div class="contact-grid">
-    <!-- 1. メール -->
-      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=nao.shigemoto@gmail.com" target="_blank" rel="noopener noreferrer" class="contact-card is-pink">
-        <span class="contact-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-          </svg>
-        </span>
-        <span class="contact-label">Mail</span>
-      </a>  
+          <form class="contact-form" id="contact-form">
+            <div class="form-row">
+              <label for="contact-name" class="form-label">お名前 <span class="required-mark">*</span></label>
+              <input type="text" id="contact-name" name="name" class="form-control" required placeholder="山田 花子">
+            </div>
 
-      <!-- 2. インスタ -->
-      <a href="https://www.instagram.com/naonodesign/" target="_blank" rel="noopener noreferrer" class="contact-card is-beige">
-        <span class="contact-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-          </svg>
-        </span>
-        <span class="contact-label">Instagram</span>
-      </a>
+            <div class="form-row">
+              <label for="contact-email" class="form-label">メールアドレス <span class="required-mark">*</span></label>
+              <input type="email" id="contact-email" name="email" class="form-control" required placeholder="example@mail.com">
+            </div>
 
-      <!-- 3. X -->
-      <a href="https://x.com/naonodesign" target="_blank" rel="noopener noreferrer" class="contact-card is-pink">
-        <span class="contact-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="currentColor">
-            <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path>
-          </svg>
-        </span>
-        <span class="contact-label">X</span>
-      </a>
-    </div>
-  </div>
-</section>   
+            <div class="form-row">
+              <label for="contact-subject" class="form-label">件名 <span class="required-mark">*</span></label>
+              <input type="text" id="contact-subject" name="subject" class="form-control" required placeholder="ホームページ制作のご相談">
+            </div>
+
+            <div class="form-row form-row--textarea">
+              <label for="contact-message" class="form-label">メッセージ本文 <span class="required-mark">*</span></label>
+              <textarea id="contact-message" name="message" class="form-control form-textarea" rows="6" required placeholder="ご相談内容やご希望の納期などをご記入ください。"></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="contact-submit-btn">送信</button>
+            </div>
+
+            <p class="contact-status" id="contact-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="contact-sns-row">
+            <a href="https://x.com/naonodesign" target="_blank" rel="noopener noreferrer" class="contact-sns-icon" aria-label="X">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path>
+              </svg>
+            </a>
+            <a href="https://www.instagram.com/naonodesign/" target="_blank" rel="noopener noreferrer" class="contact-sns-icon" aria-label="Instagram">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <p>&copy; NAO SHIGEMOTO All Rights Reserved.</p>
+    <div class="container footer-inner">
+      <p>&copy; NAO SHIGEMOTO All Rights Reserved.</p>
+      <a href="#top" class="back-to-top">Back to Top ↑</a>
+    </div>
   </footer>
 
+  <!-- 画像拡大ライトボックスモーダル -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" aria-label="閉じる" data-lightbox-close>&times;</button>
+      <div class="lightbox-body">
+        <img src="" alt="" id="lightbox-img">
+      </div>
+      <p class="lightbox-caption" id="lightbox-title"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
